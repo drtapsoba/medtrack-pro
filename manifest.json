@@ -1,0 +1,20 @@
+{
+  "name": "MedTrack Pro — CHU Tengandogo",
+  "short_name": "MedTrack Pro",
+  "description": "Suivi des patients hospitalisés en médecine interne — CHU de Tengandogo, Ouagadougou",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1f3d",
+  "theme_color": "#0f1f3d",
+  "lang": "fr",
+  "categories": ["medical", "health"],
+  "icons": [
+    { "src": "icons/icon-72.png",  "sizes": "72x72",   "type": "image/png", "purpose": "maskable any" },
+    { "src": "icons/icon-96.png",  "sizes": "96x96",   "type": "image/png", "purpose": "maskable any" },
+    { "src": "icons/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "maskable any" },
+    { "src": "icons/icon-144.png", "sizes": "144x144", "type": "image/png", "purpose": "maskable any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable any" }
+  ]
+}
